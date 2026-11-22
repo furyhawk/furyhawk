@@ -9,6 +9,10 @@ git config --global user.name "furyhawk"
 git config --global user.email furyx@hotmail.com
 git config --global pull.rebase true
 ```
+先知 (First Vision) - 124c41
+First vision of the greater good.
+
+The internet era forced the analog world to be digitised. The AI era forces the digital world to be analoged. Division of labour decided by AI.
 
 - [Nearby Bus](https://bus.furyhawk.lol/): Nearby bus App.
 - [https://git.furyhawk.lol/](https://git.furyhawk.lol/): git repo
